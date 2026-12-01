@@ -6,6 +6,9 @@
 vector<Variable> var_table;
 
 RetVal get_value(string s)
+    /*******
+     * Returns the value of a variable.
+     * ****/
 {
     for(Variable var : var_table) 
         if(var.name == s) return var.value;
